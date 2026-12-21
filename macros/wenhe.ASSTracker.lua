@@ -1,9 +1,9 @@
--- SPDX-License-Identifier: GPL-3.0-only
--- Copyright (C) 2026 WenHe
+-- SPDX-License-Identifier: LicenseRef-MITNC-1.0
+-- Copyright (C) 2026 Wen_He
 script_name = "ASS 追踪"
 script_description = "五项联动平面追踪，支持裁切、绘图和缩放外观，自动回填字幕并保留原行。"
 script_author = "WenHe"
-script_version = "0.6.1"
+script_version = "0.6.2"
 script_namespace = "wenhe.ASSTracker"
 script_url = "https://github.com/WenHe233/WenHe-Aegisub-Scripts"
 

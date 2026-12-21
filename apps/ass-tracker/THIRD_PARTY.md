@@ -1,6 +1,6 @@
 # 许可与第三方组件
 
-本工具采用仓库的 GPL-3.0-only 许可，见 `LICENSE`。完整包保留各组件的许可文件，并通过独立进程调用 FFmpeg。
+本工具采用仓库的 MITNC-1.0 许可，见 `LICENSE`。完整包保留各组件的许可文件，并通过独立进程调用 FFmpeg。
 
 - Python 3.12：PSF License，https://www.python.org/downloads/source/
 - NumPy：BSD，https://github.com/numpy/numpy

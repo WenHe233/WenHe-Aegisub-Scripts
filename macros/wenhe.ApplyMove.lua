@@ -1,5 +1,5 @@
--- SPDX-License-Identifier: GPL-3.0-only
--- Copyright (C) 2026 WenHe
+-- SPDX-License-Identifier: LicenseRef-MITNC-1.0
+-- Copyright (C) 2026 Wen_He
 
 --[[
   套用平移 (\move)
@@ -20,7 +20,7 @@
 script_name        = "套用平移 (\\move)"
 script_description = "把参考行的 \\move 位移(方向/距离)与时间套用到其它选中行"
 script_author      = "WenHe"
-script_version     = "1.0.0"
+script_version     = "1.0.1"
 script_namespace   = "wenhe.ApplyMove"
 script_url         = "https://github.com/WenHe233/WenHe-Aegisub-Scripts"
 

@@ -1,10 +1,10 @@
--- SPDX-License-Identifier: GPL-3.0-only
--- Copyright (C) 2026 WenHe
+-- SPDX-License-Identifier: LicenseRef-MITNC-1.0
+-- Copyright (C) 2026 Wen_He
 
 script_name        = "字体名称转英文 (\\fn)"
 script_description = "将选中行 \\fn 标签中的本地化字体名称替换为已安装字体的英文名称，保留 @ 前缀"
 script_author      = "WenHe"
-script_version     = "1.0.0"
+script_version     = "1.0.1"
 script_namespace   = "wenhe.EnglishFontName"
 script_url         = "https://github.com/WenHe233/WenHe-Aegisub-Scripts"
 

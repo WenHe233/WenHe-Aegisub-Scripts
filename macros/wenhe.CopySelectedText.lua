@@ -1,5 +1,5 @@
--- SPDX-License-Identifier: GPL-3.0-only
--- Copyright (C) 2026 WenHe
+-- SPDX-License-Identifier: LicenseRef-MITNC-1.0
+-- Copyright (C) 2026 Wen_He
 
 --[[
   复制选中行正文
@@ -14,7 +14,7 @@
 script_name        = "复制选中行正文"
 script_description = "将选中行的纯文本正文或原始 Text 字段复制到剪贴板"
 script_author      = "WenHe"
-script_version     = "1.0.0"
+script_version     = "1.0.1"
 script_namespace   = "wenhe.CopySelectedText"
 script_url         = "https://github.com/WenHe233/WenHe-Aegisub-Scripts"
 

@@ -1,10 +1,10 @@
--- SPDX-License-Identifier: GPL-3.0-only
--- Copyright (C) 2026 WenHe
+-- SPDX-License-Identifier: LicenseRef-MITNC-1.0
+-- Copyright (C) 2026 Wen_He
 
 script_name        = "坐标取整 (\\pos)"
 script_description = "将选中行的 \\pos 坐标四舍五入为整数或最接近的 5 的倍数"
 script_author      = "WenHe"
-script_version     = "1.0.0"
+script_version     = "1.0.1"
 script_namespace   = "wenhe.RoundPos"
 script_url         = "https://github.com/WenHe233/WenHe-Aegisub-Scripts"
 

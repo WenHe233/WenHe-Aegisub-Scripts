@@ -1,4 +1,4 @@
--- SPDX-License-Identifier: GPL-3.0-only
+-- SPDX-License-Identifier: LicenseRef-MITNC-1.0
 local source = debug.getinfo(1,'S').source
 if source:sub(1,1)=='@' then source=source:sub(2) end
 local directory = source:gsub('%.lua$','')

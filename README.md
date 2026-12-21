@@ -8,13 +8,13 @@
 
 | 脚本 | 命名空间 | 版本 | 用途 |
 | --- | --- | --- | --- |
-| 文字渐入渐出 | `wenhe.TextFadeInOut` | 2.1.0 | 用分层 `clip` 生成带柔和边缘的文字渐入、渐出效果 |
-| 套用平移 (`\move`) | `wenhe.ApplyMove` | 1.0.0 | 将参考行的 `\move` 方向、距离和时间套用到其它选中行 |
-| 复制选中行正文 | `wenhe.CopySelectedText` | 1.0.0 | 将选中行的纯文本正文或原始 Text 字段复制到剪贴板 |
-| 批量替换样式 | `wenhe.ReplaceStyles` | 1.0.0 | 检测选中行的样式，逐一选择目标样式并批量替换 |
-| 坐标取整 (`\pos`) | `wenhe.RoundPos` | 1.0.0 | 将选中行的 `\pos` 坐标四舍五入为整数或最接近的 5 的倍数 |
-| 字体名称转英文 (`\fn`) | `wenhe.EnglishFontName` | 1.0.0 | 将选中行 `\fn` 的本地化字体名称换为英文，保留 `@` 竖排前缀 |
-| ASS 追踪 | `wenhe.ASSTracker` | 0.6.1 | aegisub内的字幕追踪 |
+| 文字渐入渐出 | `wenhe.TextFadeInOut` | 2.1.1 | 用分层 `clip` 生成带柔和边缘的文字渐入、渐出效果 |
+| 套用平移 (`\move`) | `wenhe.ApplyMove` | 1.0.1 | 将参考行的 `\move` 方向、距离和时间套用到其它选中行 |
+| 复制选中行正文 | `wenhe.CopySelectedText` | 1.0.1 | 将选中行的纯文本正文或原始 Text 字段复制到剪贴板 |
+| 批量替换样式 | `wenhe.ReplaceStyles` | 1.0.1 | 检测选中行的样式，逐一选择目标样式并批量替换 |
+| 坐标取整 (`\pos`) | `wenhe.RoundPos` | 1.0.1 | 将选中行的 `\pos` 坐标四舍五入为整数或最接近的 5 的倍数 |
+| 字体名称转英文 (`\fn`) | `wenhe.EnglishFontName` | 1.0.1 | 将选中行 `\fn` 的本地化字体名称换为英文，保留 `@` 竖排前缀 |
+| ASS 追踪 | `wenhe.ASSTracker` | 0.6.2 | aegisub内的字幕追踪 |
 
 ### 字体名称转英文 (`\fn`)
 
@@ -192,4 +192,4 @@ python tools/sync_dependency_control.py --base 000000000000000000000000000000000
 
 ## 许可证
 
-本仓库以 [GNU General Public License v3.0 only](./LICENSE) 发布。
+本仓库以 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) 发布。

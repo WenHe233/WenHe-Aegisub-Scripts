@@ -1,3 +1,3 @@
-"""WenHe ASS Tracker (GPL-3.0-only)."""
+"""WenHe ASS Tracker (LicenseRef-MITNC-1.0)."""
 from pathlib import Path
 __version__ = (Path(__file__).with_name("VERSION")).read_text(encoding="utf-8").strip()

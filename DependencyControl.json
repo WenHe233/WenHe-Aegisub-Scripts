@@ -16,14 +16,14 @@
       "description": "把参考行的 \\move 位移(方向/距离)与时间套用到其它选中行",
       "channels": {
         "stable": {
-          "version": "1.0.0",
-          "released": "2026-08-06",
+          "version": "1.0.1",
+          "released": "2026-12-21",
           "default": true,
           "files": [
             {
               "name": ".lua",
               "url": "@{fileBaseUrl}@{fileName}",
-              "sha1": "692613bab0553850cbbff400662a8608dcd0a9fe"
+              "sha1": "463d33ad871eff246d7c31d227e52b39b4f9f3b0"
             }
           ]
         }
@@ -31,6 +31,9 @@
       "changelog": {
         "1.0.0": [
           "发布 1.0.0"
+        ],
+        "1.0.1": [
+          "chore(license): switch license to MITNC-1.0 and unify copyright to Wen_He"
         ]
       }
     },
@@ -41,14 +44,14 @@
       "description": "用分层 clip 生成带柔和边缘的文字渐入 / 渐出效果",
       "channels": {
         "stable": {
-          "version": "2.1.0",
-          "released": "2026-08-06",
+          "version": "2.1.1",
+          "released": "2026-12-21",
           "default": true,
           "files": [
             {
               "name": ".lua",
               "url": "@{fileBaseUrl}@{fileName}",
-              "sha1": "ccad30621646ecdc4ff2d678f1008e247ed0d142"
+              "sha1": "ede0ff15541d3f0d1469253b5b0cc04378ae6a29"
             }
           ]
         }
@@ -56,6 +59,9 @@
       "changelog": {
         "2.1.0": [
           "发布 2.1.0"
+        ],
+        "2.1.1": [
+          "chore(license): switch license to MITNC-1.0 and unify copyright to Wen_He"
         ]
       }
     },
@@ -66,14 +72,14 @@
       "description": "将选中行的纯文本正文或原始 Text 字段复制到剪贴板",
       "channels": {
         "stable": {
-          "version": "1.0.0",
-          "released": "2026-08-14",
+          "version": "1.0.1",
+          "released": "2026-12-21",
           "default": true,
           "files": [
             {
               "name": ".lua",
               "url": "@{fileBaseUrl}@{fileName}",
-              "sha1": "731f270e2db48503c6c51aae618d09ca8c22f738"
+              "sha1": "7fef830c36e43105ff3dad31723d9f5c99e499dd"
             }
           ]
         }
@@ -81,6 +87,9 @@
       "changelog": {
         "1.0.0": [
           "feat: 新增复制选中行正文脚本"
+        ],
+        "1.0.1": [
+          "chore(license): switch license to MITNC-1.0 and unify copyright to Wen_He"
         ]
       }
     },
@@ -91,20 +100,20 @@
       "description": "五项联动平面追踪，支持裁切、绘图和缩放外观，自动回填字幕并保留原行。",
       "channels": {
         "stable": {
-          "version": "0.6.1",
-          "released": "2026-09-26",
+          "version": "0.6.2",
+          "released": "2026-12-21",
           "default": true,
           "files": [
             {
               "name": ".lua",
               "url": "@{fileBaseUrl}@{fileName}",
-              "sha1": "b19fdbc441630e2e44489119ccea6b71d4741f10"
+              "sha1": "af6d0ca88d8fbf9724fe179ad830733bcb1acdd7"
             }
           ],
           "requiredModules": [
             {
               "moduleName": "wenhe.ASSTracker",
-              "version": "0.6.1",
+              "version": "0.6.2",
               "feed": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/main/DependencyControl.json"
             }
           ],
@@ -129,6 +138,9 @@
         ],
         "0.6.1": [
           "feat(tracker): support \\fay, \\r and fades in 0.6.1"
+        ],
+        "0.6.2": [
+          "chore(license): switch license to MITNC-1.0 and unify copyright to Wen_He"
         ]
       }
     },
@@ -139,14 +151,14 @@
       "description": "检测选中行的样式，逐一选择目标样式并批量替换",
       "channels": {
         "stable": {
-          "version": "1.0.0",
-          "released": "2026-10-25",
+          "version": "1.0.1",
+          "released": "2026-12-21",
           "default": true,
           "files": [
             {
               "name": ".lua",
               "url": "@{fileBaseUrl}@{fileName}",
-              "sha1": "2f96df65a90613ee0d7f975de26f4307f905ef09"
+              "sha1": "b339a41ac4d7bbd95d4da53724d6c959849c04b5"
             }
           ]
         }
@@ -154,6 +166,9 @@
       "changelog": {
         "1.0.0": [
           "feat: 新增选中行样式批量替换脚本"
+        ],
+        "1.0.1": [
+          "chore(license): switch license to MITNC-1.0 and unify copyright to Wen_He"
         ]
       }
     },
@@ -164,14 +179,14 @@
       "description": "将选中行的 \\pos 坐标四舍五入为整数或最接近的 5 的倍数",
       "channels": {
         "stable": {
-          "version": "1.0.0",
-          "released": "2026-11-17",
+          "version": "1.0.1",
+          "released": "2026-12-21",
           "default": true,
           "files": [
             {
               "name": ".lua",
               "url": "@{fileBaseUrl}@{fileName}",
-              "sha1": "e31cc58f0cfa534dfb229bfd17628c6c36caf68a"
+              "sha1": "60fa3c306a272b1df22411b9be41fd9a483589ba"
             }
           ]
         }
@@ -179,6 +194,9 @@
       "changelog": {
         "1.0.0": [
           "feat: 新增 pos 坐标整数与 5 的倍数取整脚本"
+        ],
+        "1.0.1": [
+          "chore(license): switch license to MITNC-1.0 and unify copyright to Wen_He"
         ]
       }
     },
@@ -189,14 +207,14 @@
       "description": "将选中行 \\fn 标签中的本地化字体名称替换为已安装字体的英文名称，保留 @ 前缀",
       "channels": {
         "stable": {
-          "version": "1.0.0",
-          "released": "2026-11-17",
+          "version": "1.0.1",
+          "released": "2026-12-21",
           "default": true,
           "files": [
             {
               "name": ".lua",
               "url": "@{fileBaseUrl}@{fileName}",
-              "sha1": "ac381c0a6c40fdce54e69cffbb1057e60b36d91c"
+              "sha1": "e99e5f31e2324778d554636461c124786dca8315"
             }
           ],
           "platforms": [
@@ -208,6 +226,9 @@
       "changelog": {
         "1.0.0": [
           "feat: 新增 fn 字体本地化名称转英文脚本，保留竖排前缀并校验字体身份"
+        ],
+        "1.0.1": [
+          "chore(license): switch license to MITNC-1.0 and unify copyright to Wen_He"
         ]
       }
     }
@@ -220,37 +241,37 @@
       "url": "https://github.com/WenHe233/WenHe-Aegisub-Scripts",
       "channels": {
         "stable": {
-          "version": "0.6.1",
-          "released": "2026-09-26",
+          "version": "0.6.2",
+          "released": "2026-12-21",
           "default": true,
           "files": [
             {
               "name": ".lua",
-              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.1/modules/wenhe/ASSTracker.lua",
+              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.2/modules/wenhe/ASSTracker.lua",
               "localFilePath": "./modules/wenhe/ASSTracker.lua",
-              "sha1": "e447b6b935ff7d848db2113ad148accc416af07d"
+              "sha1": "7b41969010d7b8e4c0fd331db28166807449f53b"
             },
             {
               "name": "/VERSION",
-              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.1/apps/ass-tracker/ass_tracker/VERSION",
+              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.2/apps/ass-tracker/ass_tracker/VERSION",
               "localFilePath": "./apps/ass-tracker/ass_tracker/VERSION",
-              "sha1": "cacb34dfb036af3f6d2e621cf92befcd4aa72c07"
+              "sha1": "d4d181735affaef7becbf45a01e53c2cb7b19768"
             },
             {
               "name": "/bootstrap.ps1",
-              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.1/modules/wenhe/ASSTracker/bootstrap.ps1",
+              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.2/modules/wenhe/ASSTracker/bootstrap.ps1",
               "localFilePath": "./modules/wenhe/ASSTracker/bootstrap.ps1",
               "sha1": "ac5b4f31d4e267bece0a948f3558becc7578a57b"
             },
             {
               "name": "/bridge.lua",
-              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.1/modules/wenhe/ASSTracker/bridge.lua",
+              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.2/modules/wenhe/ASSTracker/bridge.lua",
               "localFilePath": "./modules/wenhe/ASSTracker/bridge.lua",
               "sha1": "b4a9bd2ff70bb8e90eeb866c4ced7a10c2565082"
             },
             {
               "name": "/json.lua",
-              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.1/modules/wenhe/ASSTracker/json.lua",
+              "url": "https://raw.githubusercontent.com/WenHe233/WenHe-Aegisub-Scripts/wenhe.ASSTracker-v0.6.2/modules/wenhe/ASSTracker/json.lua",
               "localFilePath": "./modules/wenhe/ASSTracker/json.lua",
               "sha1": "916956dc5311deadd022022697362979f2b853c2"
             }
